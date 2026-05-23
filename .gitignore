@@ -1,0 +1,9 @@
+*.vcd
+*.log
+*.wave
+work/
+obj_dir/
+*.o
+*.hex
+*.mem
+.Xil/
